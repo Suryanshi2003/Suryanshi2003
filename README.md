@@ -36,19 +36,26 @@ Software engineer who builds AI applications with LLMs, RAG and multi-agent work
 
 **Languages**
 
-<img src="https://skillicons.dev/icons?i=py,cpp" alt="Python, C++" /> ![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square)
+<img src="https://skillicons.dev/icons?i=py,cpp" alt="Python, C++" />
+
+![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square)
 
 **Backend and web**
 
-<img src="https://skillicons.dev/icons?i=fastapi,angular,docker,redis" alt="FastAPI, Angular, Docker, Redis" /> ![REST APIs](https://img.shields.io/badge/REST_APIs-009688?style=flat-square)
+<img src="https://skillicons.dev/icons?i=fastapi,angular,docker,redis" alt="FastAPI, Angular, Docker, Redis" />
+
+![REST APIs](https://img.shields.io/badge/REST_APIs-009688?style=flat-square)
 
 **Databases**
 
-<img src="https://skillicons.dev/icons?i=mysql,postgres,sqlite" alt="MySQL, PostgreSQL, SQLite" /> ![BigQuery](https://img.shields.io/badge/BigQuery-669DF6?style=flat-square&logo=googlebigquery&logoColor=white)
+<img src="https://skillicons.dev/icons?i=mysql,postgres,sqlite" alt="MySQL, PostgreSQL, SQLite" />
+
+![BigQuery](https://img.shields.io/badge/BigQuery-669DF6?style=flat-square&logo=googlebigquery&logoColor=white)
 
 **AI and machine learning**
 
 <img src="https://skillicons.dev/icons?i=tensorflow" alt="TensorFlow" />
+
 ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
 ![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langgraph&logoColor=white)
 ![LangSmith](https://img.shields.io/badge/LangSmith-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
@@ -59,7 +66,9 @@ Software engineer who builds AI applications with LLMs, RAG and multi-agent work
 
 **Tools and testing**
 
-<img src="https://skillicons.dev/icons?i=git,github,githubactions,postman,vscode,idea,jest" alt="Git, GitHub, GitHub Actions, Postman, VS Code, IntelliJ IDEA, Jest" /> ![Jupyter Notebook](https://img.shields.io/badge/Jupyter_Notebook-F37626?style=flat-square&logo=jupyter&logoColor=white)
+<img src="https://skillicons.dev/icons?i=git,github,githubactions,postman,vscode,idea,jest" alt="Git, GitHub, GitHub Actions, Postman, VS Code, IntelliJ IDEA, Jest" />
+
+![Jupyter Notebook](https://img.shields.io/badge/Jupyter_Notebook-F37626?style=flat-square&logo=jupyter&logoColor=white)
 
 ## 💼 Experience
 
