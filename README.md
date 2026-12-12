@@ -1,16 +1,29 @@
-## Hi there 👋
+# Hi, I'm Suryanshi 👋
 
-<!--
-**Suryanshi2003/Suryanshi2003** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software engineer and AI & ML graduate from IGDTUW. I'm interested in GenAI, LLMs and building things with them.
 
-Here are some ideas to get you started:
+## 🚀 Projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**[Citewise](https://github.com/Suryanshi2003/Citewise---AI-Research-Assistant)**: AI research assistant that answers questions across multiple documents and cites its sources.
+`Python` `LangChain` `Hybrid search (BM25 + vectors)` `Cross-encoder reranking`
+
+**[AgentVoyage](https://agentvoyage-to09.onrender.com/)** (live demo): Multi-agent system with four LLM agents in a stateful pipeline, with persistent memory.
+`LangGraph` `FastAPI` `PostgreSQL` `Groq API`
+
+## 💼 Experience
+
+- **Software Engineering Intern**, UKG (Jan – Jul 2026)
+- **Data Engineering Intern**, Walmart (May – Jul 2025)
+
+## 🛠️ Skills
+
+`Python` `SQL` `BigQuery` `LangChain` `LangGraph` `RAG` `FastAPI` `Git` `Docker`
+
+## 🏆 Achievements
+
+- Top 50 nationwide, Walmart CodeHers Challenge 2025
+- HackerRank SQL 5-Star Gold Badge
+
+## 📫 Connect
+
+[LinkedIn](https://linkedin.com/in/suryanshi2003)
