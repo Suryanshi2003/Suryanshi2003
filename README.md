@@ -53,8 +53,8 @@ Software engineer who builds AI applications with LLMs, RAG and multi-agent work
 
 | 🏢 Company | 💻 Designation | 🗓️ Duration |
 |:---:|:---:|:---:|
-| ![UKG](https://img.shields.io/badge/UKG-005151?style=for-the-badge) | **Software Engineering Intern** | Jan 2026 – Jul 2026 |
-| ![Walmart](https://img.shields.io/badge/Walmart-0071CE?style=for-the-badge) | **Data Engineering Intern** | May 2025 – Jul 2025 |
+| <img src="https://www.google.com/s2/favicons?domain=ukg.com&sz=128" width="48" alt="UKG logo" /><br/><b>UKG</b> | **Software Engineering Intern** | Jan 2026 – Jul 2026 |
+| <img src="https://www.google.com/s2/favicons?domain=walmart.com&sz=128" width="48" alt="Walmart logo" /><br/><b>Walmart</b> | **Data Engineering Intern** | May 2025 – Jul 2025 |
 
 </div>
 
