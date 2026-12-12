@@ -31,14 +31,14 @@
 
 | Project | What it does | Built with |
 |---|---|---|
-| **[Citewise](https://github.com/Suryanshi2003/Citewise---AI-Research-Assistant)** | Answers questions across multiple documents, with source citations | Python, LangChain, BM25 + vector search, cross-encoder reranking |
+| **[Citewise](https://citewise-three.vercel.app/)** (live demo) · [code](https://github.com/Suryanshi2003/Citewise---AI-Research-Assistant) | Answers questions across multiple documents, with source citations | Python, LangChain, BM25 + vector search, cross-encoder reranking |
 | **[AgentVoyage](https://agentvoyage-to09.onrender.com/)** (live demo) | Four LLM agents working in a stateful pipeline with persistent memory | LangGraph, FastAPI, PostgreSQL, Groq API |
 
 ## 🛠️ Tech Stack
 
 **Languages, backend and tools**
 
-<img src="https://skillicons.dev/icons?i=py,fastapi,flask,postgres,docker,git,github" alt="Python, FastAPI, Flask, PostgreSQL, Docker, Git, GitHub" />
+<img src="https://skillicons.dev/icons?i=py,fastapi,postgres,docker,git,github" alt="Python, FastAPI, PostgreSQL, Docker, Git, GitHub" />
 
 **AI and data**
 
