@@ -66,7 +66,7 @@ Software engineer who builds AI applications with LLMs, RAG and multi-agent work
 
 **Tools and testing**
 
-<img src="https://skillicons.dev/icons?i=git,github,githubactions,postman,vscode,idea,jest" alt="Git, GitHub, GitHub Actions, Postman, VS Code, IntelliJ IDEA, Jest" />
+<img src="https://skillicons.dev/icons?i=git,github,postman,vscode,idea" alt="Git, GitHub, Postman, VS Code, IntelliJ IDEA" />
 
 ![Jupyter Notebook](https://img.shields.io/badge/Jupyter_Notebook-F37626?style=flat-square&logo=jupyter&logoColor=white)
 
