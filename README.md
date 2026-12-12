@@ -13,7 +13,6 @@
 
 - 🎓 B.Tech in AI & ML, Indira Gandhi Delhi Technical University for Women (2026)
 - 🤖 Interested in Generative AI, LLMs and AI engineering
-- 🔭 Built Citewise (RAG research assistant) and AgentVoyage (multi-agent system)
 
 ## 📊 Highlights
 
