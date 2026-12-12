@@ -2,17 +2,16 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=180&section=header&text=Suryanshi&fontSize=56&fontColor=ffffff" width="100%" alt="Suryanshi" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&center=true&vCenter=true&width=600&lines=Software+Engineer;AI+%26+ML+Graduate+from+IGDTUW;Building+with+LLMs%2C+RAG+and+LangGraph" alt="Software Engineer, AI and ML graduate, building with LLMs" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&center=true&vCenter=true&width=600&lines=Software+Engineer;Building+with+LLMs%2C+RAG+and+LangGraph" alt="Software Engineer building with LLMs" />
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/suryanshi2003)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:suryanshi1503@gmail.com)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:suryanshi697@gmail.com)
 
 </div>
 
 ## 👩‍💻 About Me
 
-- 🎓 B.Tech in AI & ML, Indira Gandhi Delhi Technical University for Women (2026)
-- 🤖 Interested in Generative AI, LLMs and AI engineering
+Software engineer who builds AI applications with LLMs, RAG and multi-agent workflows, with internship experience in software and data engineering.
 
 ## 📊 Highlights
 
@@ -21,7 +20,6 @@
 ![Internships](https://img.shields.io/badge/Internships-Walmart_%7C_UKG-0071CE?style=for-the-badge)
 ![CodeHers](https://img.shields.io/badge/Walmart_CodeHers_2025-Top_50_Nationwide-FFC220?style=for-the-badge)
 ![SQL](https://img.shields.io/badge/HackerRank_SQL-5_Star_Gold-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white)
-![CGPA](https://img.shields.io/badge/CGPA-8.37-8A2BE2?style=for-the-badge)
 
 <img src="./profile/top-langs.svg" alt="Most used languages" />
 
@@ -51,11 +49,14 @@
 
 ## 💼 Experience
 
-**Software Engineering Intern**, UKG, Pune (Jan – Jul 2026)
+<div align="center">
 
-**Data Engineering Intern**, Walmart, Bangalore (May – Jul 2025)
-- Consolidated 3 dashboard tables using SQL transformations and deduplication, improving reporting accuracy for 20+ engineers
-- Analyzed BigQuery query costs and presented cost-saving recommendations to senior engineers
+| 🏢 Company | 💻 Designation | 🗓️ Duration |
+|:---:|:---:|:---:|
+| ![UKG](https://img.shields.io/badge/UKG-005151?style=for-the-badge) | **Software Engineering Intern** | Jan 2026 – Jul 2026 |
+| ![Walmart](https://img.shields.io/badge/Walmart-0071CE?style=for-the-badge) | **Data Engineering Intern** | May 2025 – Jul 2025 |
+
+</div>
 
 ## 🏆 Achievements
 
